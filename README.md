@@ -10,3 +10,7 @@ J'ai donc créer un petit module avec une fiche RJ45 pour cabler la liaison entr
 #########  EN  #########
 TTL modules for Linky meters. In my setup, with the meter outside and a thick stone wall, wireless communication from a module to transmit the Linky meter's tele-info frames was impossible.
 So I created a small module with an RJ45 connector to wire the connection between this module and the microcontroller inside. I also created a version with the microcontroller integrated into the module.
+
+<img width="1021" height="1130" alt="Capture d&#39;écran 2026-01-21 180322" src="https://github.com/user-attachments/assets/53aef0dc-0914-4a96-b18a-fb9eaa4feb6a" />
+<img width="994" height="1137" alt="Capture d&#39;écran 2026-01-21 180342" src="https://github.com/user-attachments/assets/b7998bbc-c261-4fdc-b1b6-dfec49bebd9f" />
+<img width="1011" height="1124" alt="Capture d&#39;écran 2026-01-21 180304" src="https://github.com/user-attachments/assets/4d51eda0-a802-4b87-9fc5-f3fc39b0d710" />
