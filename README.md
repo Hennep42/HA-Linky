@@ -13,6 +13,8 @@ So I created a small module with an RJ45 connector to wire the connection betwee
 
 <img width="1021" height="1130" alt="Capture d&#39;écran 2026-01-21 180322" src="https://github.com/user-attachments/assets/53aef0dc-0914-4a96-b18a-fb9eaa4feb6a" />
 <img width="994" height="1137" alt="Capture d&#39;écran 2026-01-21 180342" src="https://github.com/user-attachments/assets/b7998bbc-c261-4fdc-b1b6-dfec49bebd9f" />
+
+Module sans fil:
 <img width="1011" height="1124" alt="Capture d&#39;écran 2026-01-21 180304" src="https://github.com/user-attachments/assets/4d51eda0-a802-4b87-9fc5-f3fc39b0d710" />
 <img width="948" height="756" alt="Capture d&#39;écran 2026-01-14 001318" src="https://github.com/user-attachments/assets/15926dc4-3ca8-45de-bd3e-3c2c7d1ff1a7" />
 <img width="794" height="618" alt="Capture d&#39;écran 2026-01-14 001336" src="https://github.com/user-attachments/assets/a94e1f7a-c619-49f2-8065-f8e5000d9906" />
